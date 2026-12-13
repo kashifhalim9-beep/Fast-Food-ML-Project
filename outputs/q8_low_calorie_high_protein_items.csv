@@ -1,0 +1,11 @@
+rank,restaurant,item,calories,protein,total_fat,total_carb,protein_calorie_ratio
+1,Sonic,Ultimate Chicken Club,100,39.0,64,65,0.39
+2,Chick Fil-A,4 Piece Grilled Chicken Nuggets,70,13.0,2,1,0.1857
+3,Chick Fil-A,12 Piece Grilled Chicken Nuggets,210,38.0,5,3,0.181
+4,Chick Fil-A,8 piece Grilled Chicken Nuggets,140,25.0,4,2,0.1786
+5,Chick Fil-A,6 Piece Grilled Chicken Nuggets,110,19.0,3,2,0.1727
+6,Subway,Double Chicken Salad,220,36.0,5,10,0.1636
+7,Dairy Queen,Grilled Chicken Garden Greens Salad,150,23.0,2,10,0.1533
+8,Subway,Oven Roasted Chicken Salad,140,19.0,3,10,0.1357
+9,Mcdonalds,Premium Bacon Ranch Salad w/ Grilled Chicken,320,42.0,14,9,0.1312
+10,Subway,Roast Beef Salad,140,18.0,4,10,0.1286

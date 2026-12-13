@@ -1,0 +1,113 @@
+FAST FOOD DATASET ANALYSIS REPORT
+======================================
+Source: data/fast_food.csv
+Rows analyzed: 513
+Restaurants: 8
+
+1. Restaurant with the highest number of food items
+restaurant  item_count
+ Taco Bell         113
+
+2. Top 10 food items with the highest calories
+ rank  restaurant                                             item  calories
+    1   Mcdonalds       20 piece Buttermilk Crispy Chicken Tenders      2430
+    2   Mcdonalds                       40 piece Chicken McNuggets      1770
+    3   Mcdonalds 10 piece Sweet N' Spicy Honey BBQ Glazed Tenders      1600
+    4 Burger King                          American Brewhouse King      1550
+    5   Mcdonalds       12 piece Buttermilk Crispy Chicken Tenders      1510
+    6       Sonic Garlic Parmesan Dunked Ultimate Chicken Sandwich      1350
+    7       Sonic   Super Sonic Bacon Double Cheeseburger (w/mayo)      1280
+    8 Dairy Queen    6 Piece Chicken Strip Basket w/ Country Gravy      1260
+    9 Burger King                                       Rodeo King      1250
+   10       Sonic          Super Sonic Double Cheeseburger W/ Mayo      1220
+
+3. Average calorie count for each restaurant
+ restaurant  average_calories
+  Mcdonalds            640.35
+      Sonic            631.70
+Burger King            608.57
+      Arbys            532.73
+Dairy Queen            520.24
+     Subway            503.02
+  Taco Bell            443.01
+Chick Fil-A            384.44
+
+4. Restaurant with the highest average protein
+restaurant  average_protein
+ Mcdonalds             40.3
+
+5. Restaurants with the highest and lowest average total fat
+Highest:
+restaurant  average_total_fat
+     Sonic              37.64
+Lowest:
+ restaurant  average_total_fat
+Chick Fil-A              16.15
+
+6. Food items with the highest sugar amounts
+ rank  restaurant                                                item  sugar  calories
+    1   Mcdonalds    10 piece Sweet N' Spicy Honey BBQ Glazed Tenders     87      1600
+    2   Mcdonalds     6 piece Sweet N' Spicy Honey BBQ Glazed Tenders     52       960
+    3 Burger King  Chicken, Apple & Cranberry Salad w/ Crispy Chicken     37       700
+    4      Subway               Footlong Sweet Onion Chicken Teriyaki     36       760
+    5   Mcdonalds     4 piece Sweet N' Spicy Honey BBQ Glazed Tenders     35       640
+    6 Burger King Chicken, Apple & Cranberry Salad w/ Grilled Chicken     34       560
+    7 Dairy Queen                                  Large Cheese Curds     30      1050
+    8      Subway                          Footlong Meatball Marinara     24       960
+    9      Subway                         Footlong Corned Beef Reuben     24       940
+   10       Arbys                                     Arby-Q Sandwich     23       400
+
+7. Salad vs Other average calories, fat, carbohydrates, and protein
+Comparison unavailable: the dataset is missing Salad item type(s). Available item type(s): Other.
+Averages for the available type(s):
+salad  calories  total_fat  total_carb  protein
+Other    531.11       26.6       45.65    27.92
+
+8. Best low-calorie / high-protein items
+Ranking criterion: protein divided by calories, then protein descending.
+ rank  restaurant                                         item  calories  protein  total_fat  total_carb  protein_calorie_ratio
+    1       Sonic                        Ultimate Chicken Club       100     39.0         64          65                 0.3900
+    2 Chick Fil-A              4 Piece Grilled Chicken Nuggets        70     13.0          2           1                 0.1857
+    3 Chick Fil-A             12 Piece Grilled Chicken Nuggets       210     38.0          5           3                 0.1810
+    4 Chick Fil-A              8 piece Grilled Chicken Nuggets       140     25.0          4           2                 0.1786
+    5 Chick Fil-A              6 Piece Grilled Chicken Nuggets       110     19.0          3           2                 0.1727
+    6      Subway                         Double Chicken Salad       220     36.0          5          10                 0.1636
+    7 Dairy Queen          Grilled Chicken Garden Greens Salad       150     23.0          2          10                 0.1533
+    8      Subway                   Oven Roasted Chicken Salad       140     19.0          3          10                 0.1357
+    9   Mcdonalds Premium Bacon Ranch Salad w/ Grilled Chicken       320     42.0         14           9                 0.1312
+   10      Subway                             Roast Beef Salad       140     18.0          4          10                 0.1286
+
+9. Top 10 least healthy items by Health Risk Score
+Score weights: calories 20%, total fat 20%, saturated fat 20%, trans fat 15%, cholesterol 15%, sodium 10%.
+Each input is min-max normalized to 0-100 before weighting.
+ rank  restaurant                                           item  health_risk_score  calories  total_fat  sat_fat  trans_fat  cholesterol  sodium
+    1 Burger King                        American Brewhouse King              83.55      1550        126     47.0        8.0          805    1820
+    2   Mcdonalds     20 piece Buttermilk Crispy Chicken Tenders              72.81      2430        141     24.0        2.0          475    6080
+    3       Sonic Super Sonic Bacon Double Cheeseburger (w/mayo)              53.83      1280         92     36.0        4.0          260    1630
+    4       Sonic        Super Sonic Double Cheeseburger W/ Mayo              51.31      1220         87     34.0        4.0          245    1520
+    5 Burger King                                     Rodeo King              49.60      1250         82     31.0        3.5          230    2270
+    6   Mcdonalds                     40 piece Chicken McNuggets              49.33      1770        107     18.0        0.5          295    3370
+    7 Burger King                                 Farmhouse King              48.44      1220         80     28.0        3.0          335    2050
+    8       Sonic       Super Sonic Jalapeno Double Cheeseburger              48.17      1120         76     32.0        4.0          235    1690
+    9       Sonic     Super Sonic Double Cheeseburger W/ Ketchup              48.13      1130         76     32.0        4.0          235    1620
+   10       Sonic     Super Sonic Double Cheeseburger W/ Mustard              47.94      1120         76     32.0        4.0          235    1550
+
+10. Restaurant healthiest-menu ranking
+Item score: 20% calories, 15% fat, 15% sugar, 15% sodium, 10% fiber, 10% protein, 15% combined vitamins/minerals.
+Lower calories, fat, sugar, and sodium receive higher scores; fiber, protein, and vitamins receive higher scores.
+ rank  restaurant  average_health_score
+    1      Subway                 62.80
+    2   Taco Bell                 61.61
+    3 Chick Fil-A                 60.91
+    4 Dairy Queen                 57.84
+    5   Mcdonalds                 57.28
+    6       Arbys                 57.15
+    7 Burger King                 56.01
+    8       Sonic                 55.48
+
+DATA QUALITY NOTES
+------------------
+- Duplicate rows were removed.
+- Numeric values that could not be parsed were treated as missing.
+- Missing numeric values were replaced by the median of their column.
+- Missing vitamin/mineral values are included using the median-imputed values.
